@@ -1,0 +1,12 @@
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+chroma_db/
+.cache/
+.vscode/
+.streamlit/secrets.toml
+*.log
